@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VibeCheck - Discover Your Vibe</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="brand">WELCOME TO</div>
+  <h1>VibeCheck ✨</h1>
+  <p>Discover Your Vibe, Unlock Your Potential!</p>
+
+  <div class="hero-art">
+    <span class="side-mascot">🌷</span>
+    <div class="mascot">🐻</div>
+    <span class="side-mascot">🌈</span>
+  </div>
+
+  <div class="hero-tag">
+    ♡ Your Little Space to Grow ♡
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="welcome">
+    <div class="welcome-art">🧸</div>
+    <div>
+      <h2>Hello, Vibe Explorer! 💗</h2>
+      <p>
+        Ready to discover something new about yourself?
+        Choose your favourite vibe, complete a fun challenge
+        and celebrate every little achievement!
+      </p>
+    </div>
+  </div>
+
+  <h2 class="section-title">🌸 Choose Your Challenge</h2>
+  <p class="section-subtitle">
+    Pick a category and let's have some fun!
+  </p>
+
+  <div class="categories">
+
+    <button class="category creative"
+      onclick="showChallenge('Creative')">
+      <span class="art">🎨</span>
+      <h3>Creative</h3>
+      <p>Let your imagination bloom!</p>
+    </button>
+
+    <button class="category selfcare"
+      onclick="showChallenge('Self-Care')">
+      <span class="art">🌿</span>
+      <h3>Self-Care</h3>
+      <p>Give yourself some love.</p>
+    </button>
+
+    <button class="category adventure"
+      onclick="showChallenge('Adventure')">
+      <span class="art">🦋</span>
+      <h3>Adventure</h3>
+      <p>Explore and try something new!</p>
+    </button>
+
+    <button class="category social"
+      onclick="showChallenge('Social')">
+      <span class="art">💌</span>
+      <h3>Social</h3>
+      <p>Spread kindness and happiness.</p>
+    </button>
+
+  </div>
+
+  <!-- CHALLENGE BOX -->
+
+  <div class="challenge-box" id="challengeBox">
+
+    <div class="challenge-heading">
+      <div class="big-art" id="categoryArt">🎨</div>
+      <h2 id="categoryTitle"></h2>
+      <p>Here is your special challenge!</p>
+    </div>
+
+    <div class="challenge-question">
+      <span class="star">⭐</span>
+      <p id="question"></p>
+    </div>
+
+    <div class="motivation">
+      <div class="motivation-art">💜 🌟 💜</div>
+      <h3>A Little Motivation</h3>
+      <p id="motivationText"></p>
+    </div>
+
+    <div class="upload-section">
+
+      <p class="evidence-help">
+        Submit a picture, a written reflection, or both.
+      </p>
+
+      <label for="evidence">📸 Upload a Picture (optional)</label>
+      <input type="file" id="evidence" accept="image/*">
+
+      <img id="preview" alt="Evidence preview">
+
+      <label for="reflection">📝 Write About Your Experience (optional)</label>
+      <textarea id="reflection"
+        placeholder="Tell us how you completed your challenge..."></textarea>
+
+      <button class="submit-btn" onclick="submitProof()">
+        Submit My Challenge ♡
+      </button>
+
+      <div class="status" id="status">
+        🎉 Amazing! You completed your challenge!
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PROGRESS -->
+
+  <div class="progress-card">
+    <div class="progress-art">🏆</div>
+    <h2>Your Achievement</h2>
+    <p id="total">0 challenges completed</p>
+
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <p id="progressText">
+      Every little step counts! Keep going! 💗
+    </p>
+  </div>
+
+  <!-- RECORDS -->
+
+  <div class="records">
+    <h2>🎀 My Completed Challenges</h2>
+
+    <div id="recordList">
+      <div class="empty-state">
+        <span>🐰</span>
+        Your completed challenges will appear here!
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-art">🌷 🧸 🌷</div>
+  <h3>VibeCheck ♡</h3>
+  <p>Discover Yourself, One Challenge at a Time.</p>
+  <p style="margin-top:12px;font-size:12px;">
+    © 2026 VibeCheck | Made with Love
+  </p>
+</footer>
+
+<script src="js/challenge.js"></script>
+
+</body>
+</html>
